@@ -38,7 +38,7 @@ function checkDay() {
 let numbers = []
 let shown = 0
 let finished = false
-const missingNumberMode = () => !subtract && mode.value !== "repeat"
+const missingNumberMode = () => subtract || mode.value !== "repeat"
 const displayCount = () => missingNumberMode() ? 19 : 20
 
 function createNumbers(withRepeats) {

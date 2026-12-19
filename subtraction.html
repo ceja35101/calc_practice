@@ -12,16 +12,16 @@
     <main class="addition-main">
       <h1>引き算練習</h1>
       <p id="daily-progress" role="status"></p>
-      <p>20個の数字を計算する1セットを1問として数えます。</p>
+      <p>19個の数字を引き、最後の数字を当てる1セットを1問として数えます。</p>
       <p>重複なし：1〜20を各1回、210から引きます。</p>
-      <p id="addition-guide">210から、表示される20個の数字を順番に引いてください。</p>
+      <p id="addition-guide">210から19個の数字を順番に引き、残った数（20個目の数字）を入力してください。</p>
       <div id="addition-display" aria-live="polite" aria-atomic="true">
         <span id="number-label">準備完了</span>
         <strong id="current-number">210</strong>
       </div>
       <button id="button" type="button">開始する</button>
       <form id="total-form" hidden novalidate>
-        <label for="total-input">最後の答え</label>
+        <label for="total-input">20個目の数字（1〜20）</label>
         <input id="total-input" type="text" inputmode="numeric" autocomplete="off" aria-describedby="total-result">
         <button class="nav-button" type="submit">回答する</button>
       </form>
@@ -32,6 +32,6 @@
         <p id="calculation-text">まだ数字を表示していません。</p>
       </section>
     </main>
-    <script src="addition.js?v=4"></script>
+    <script src="addition.js?v=5"></script>
   </body>
 </html>

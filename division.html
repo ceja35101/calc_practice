@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>割り算練習</title>
+  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="division.css?v=1">
+</head>
+<body class="division-page">
+  <nav><a class="nav-button" href="index.html">掛け算へ</a></nav>
+  <main>
+    <h1>割り算練習</h1>
+    <p id="progress" role="status"></p>
+    <p id="division-question"></p>
+    <form id="division-form" novalidate>
+      <div class="division-inputs">
+        <label>商<input id="quotient" type="text" inputmode="numeric" autocomplete="off" aria-describedby="division-result"></label>
+        <label>余り<input id="remainder" type="text" inputmode="numeric" autocomplete="off" aria-describedby="division-result"></label>
+      </div>
+      <p class="hint">割り切れる場合は余りに0を入力してください。</p>
+      <button id="button" type="submit">回答する</button>
+    </form>
+    <p id="division-result" role="status"></p>
+    <button id="division-next" class="nav-button" type="button" hidden>次の問題へ</button>
+    <p id="division-summary"></p>
+  </main>
+  <script src="division.js?v=1"></script>
+</body>
+</html>
